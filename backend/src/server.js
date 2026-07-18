@@ -1,8 +1,4 @@
 dotenv.config();
- 
-import dns from 'node:dns'; 
-dns.setServers(['1.1.1.1', '8.8.8.8']); 
-//This solves the querySrv ECONNREFUSED error.
 
 // package imports
 import express from 'express';
